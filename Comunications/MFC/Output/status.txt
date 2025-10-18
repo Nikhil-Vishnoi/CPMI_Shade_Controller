@@ -1,0 +1,1 @@
+{'pressure': '+041.09', 'temperature': '+021.96', 'volumetric_flow': '+0000.0', 'mass_flow': '+0000.0', 'setpoint': '+0000.0', 'gas': 'Ar', 'control_point': 'mass flow'}
